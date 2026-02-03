@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 300px;
+}
+
+textarea {
+  width: 100%;
+  height: 80px;
+  padding: 8px;
+}
+
+#count {
+  margin-top: 5px;
+  transition: color 0.3s ease;
+}
+
+.warning {
+  color: red;
+}
